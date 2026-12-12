@@ -9,7 +9,7 @@ Use Gemini CLI to check whether a domain can receive mail, see where an alias fo
 ## Install and connect
 
 ```sh
-gemini extensions install https://github.com/Saadlulu/forwardmailto-gemini
+gemini extensions install https://github.com/ForwardMailTo/forwardmailto-gemini
 ```
 
 Start a new Gemini CLI session. Run `/mcp auth forwardmailto` and sign in to ForwardMailTo in the browser as a workspace admin. Select your workspace. Choose read access for domain and delivery checks, or include setup access to prepare routing changes. Back in Gemini CLI, run `/mcp list` to see the connected tools.
