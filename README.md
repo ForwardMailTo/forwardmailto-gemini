@@ -1,8 +1,10 @@
 # ForwardMailTo for Gemini CLI
 
-Let customers reach you by email at your own domain. Reply from your inbox, Slack, or Telegram.
+**Send and receive email using your own domain.**
 
-Handle customer email yourself or have your team answer together in a connected chat. Use Gemini CLI to check whether a domain can receive mail, see where an alias forwards, or prepare a routing change.
+Give customers an address like hello@yourdomain.com. Their messages arrive in your inbox, Slack, or Telegram, where you or your team can reply from your business address.
+
+Use Gemini CLI to check whether a domain can receive mail, see where an alias forwards, or prepare a routing change.
 
 ## Install and connect
 
